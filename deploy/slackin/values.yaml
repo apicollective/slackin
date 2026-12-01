@@ -4,7 +4,7 @@ fullnameOverride: "slackin"
 team: foundation
 
 image:
-  repository: flowcommerce/slackin
+  repository: 479720515435.dkr.ecr.us-east-1.amazonaws.com/flowcommerce/slackin
 
 service:
   healthcheckEndpoint: /data
